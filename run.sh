@@ -1,0 +1,1 @@
+mvn exec:java -Dexec.mainClass="org.vedant.Main" -Dexec.args="$*"

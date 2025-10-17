@@ -1,0 +1,126 @@
+2025-08-10 18:14:27 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: .DS_Store
+2025-08-10 18:14:27 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 0
+2025-08-10 18:14:27 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 0 tokens extracted
+2025-08-10 18:14:27 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 0 tokens from file: .DS_Store
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 2230
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 275 tokens extracted
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 275 tokens from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theRainKnows.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 2688
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 335 tokens extracted
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 335 tokens from file: theRainKnows.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theSoundofSilence.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 2586
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 305 tokens extracted
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 305 tokens from file: theSoundofSilence.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Industry Analysis Report (1).pdf
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 22564
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 1925 tokens extracted
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 1925 tokens from file: Industry Analysis Report (1).pdf
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theLastPage.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 2833
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 360 tokens extracted
+2025-08-10 18:14:28 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 360 tokens from file: theLastPage.txt
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 18:14:28 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 19:04:05 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 16
+2025-08-10 19:04:05 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
+2025-08-10 19:29:33 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 26
+2025-08-10 19:29:33 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 3 tokens extracted
+2025-08-10 19:33:11 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: direct electricity demand
+2025-08-10 19:33:11 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 25
+2025-08-10 19:33:11 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 3 tokens extracted
+2025-08-10 19:40:46 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: tu chutiya
+2025-08-10 19:40:46 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length 10
+2025-08-10 19:40:46 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
+2025-08-10 19:41:47 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: tu chutiya
+2025-08-10 19:41:47 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 10
+2025-08-10 19:41:47 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
+2025-08-10 19:41:47 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Search query returned no results
+2025-08-10 21:12:30 [org.vedant.Main.main()] WARN  org.vedant.FileParser - File type not supported: .DS_Store
+2025-08-10 21:12:30 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: .DS_Store
+2025-08-10 21:12:30 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 0
+2025-08-10 21:12:30 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 0 tokens extracted
+2025-08-10 21:12:30 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 0 tokens from file: .DS_Store
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2230
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 290 tokens extracted
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 290 tokens from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theRainKnows.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2688
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 342 tokens extracted
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 342 tokens from file: theRainKnows.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theSoundofSilence.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2586
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 314 tokens extracted
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 314 tokens from file: theSoundofSilence.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Industry Analysis Report (1).pdf
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 22564
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2795 tokens extracted
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 2795 tokens from file: Industry Analysis Report (1).pdf
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theLastPage.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2833
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 365 tokens extracted
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 365 tokens from file: theLastPage.txt
+2025-08-10 21:12:31 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 21:12:31 [org.vedant.Main.main()] TRACE org.vedant.JsonWriter - Inverted Index written to src/main/resources/invertedIndex.json
+2025-08-10 21:26:21 [org.vedant.Main.main()] WARN  org.vedant.CorpusBuilder - Unsupported File Type: .DS_Store
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2230
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 290 tokens extracted
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 290 tokens from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theRainKnows.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2688
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 342 tokens extracted
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 342 tokens from file: theRainKnows.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theSoundofSilence.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2586
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 314 tokens extracted
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 314 tokens from file: theSoundofSilence.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Industry Analysis Report (1).pdf
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 22564
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2795 tokens extracted
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 2795 tokens from file: Industry Analysis Report (1).pdf
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theLastPage.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2833
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 365 tokens extracted
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 365 tokens from file: theLastPage.txt
+2025-08-10 21:26:22 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 21:26:22 [org.vedant.Main.main()] TRACE org.vedant.JsonWriter - Inverted Index written to src/main/resources/invertedIndex.json
+2025-08-10 21:26:59 [org.vedant.Main.main()] WARN  org.vedant.CorpusBuilder - Skipping Unsupported File Type: .DS_Store
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2230
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 290 tokens extracted
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 290 tokens from file: Virtual_Machine_Assignment_Vedant_Arsule.pdf
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theRainKnows.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2688
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 342 tokens extracted
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 342 tokens from file: theRainKnows.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theSoundofSilence.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2586
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 314 tokens extracted
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 314 tokens from file: theSoundofSilence.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: Industry Analysis Report (1).pdf
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 22564
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2795 tokens extracted
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 2795 tokens from file: Industry Analysis Report (1).pdf
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Tokenizing content from file: theLastPage.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 2833
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 365 tokens extracted
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.CorpusBuilder - Extracted 365 tokens from file: theLastPage.txt
+2025-08-10 21:27:00 [org.vedant.Main.main()] INFO  org.vedant.CorpusBuilder - Inverted Index Successfully Created
+2025-08-10 21:27:00 [org.vedant.Main.main()] TRACE org.vedant.JsonWriter - Inverted Index written to src/main/resources/invertedIndex.json
+2025-08-18 14:19:10 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: financial market
+2025-08-18 14:19:10 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 16
+2025-08-18 14:19:10 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
+2025-08-20 22:23:01 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: financial markets
+2025-08-20 22:23:01 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 17
+2025-08-20 22:23:01 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
+2025-08-20 22:23:51 [org.vedant.Main.main()] TRACE org.vedant.SearchEngine - Executing Search Query: financial markets
+2025-08-20 22:23:51 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Starting Tokenization for input text of length: 17
+2025-08-20 22:23:51 [org.vedant.Main.main()] TRACE org.vedant.Tokenizer - Tokenization Complete. 2 tokens extracted
